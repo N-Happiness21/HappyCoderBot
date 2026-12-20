@@ -98,7 +98,6 @@ The Cybersecurity Awareness Bot is an interactive console-based application desi
 
 - text
 C:\Users\Ntokozo & Jabulile\source\repos\CyberSecurityAwarenessBot\VoiceGreeting.wav
-Note: If this file path is incorrect or the file is missing, the application will still run but the voice greeting will not play.
 
 # Installation
 - Clone or download the repository
